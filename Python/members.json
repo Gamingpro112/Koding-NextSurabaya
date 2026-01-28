@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Dio",
+        "member_id": "M001",
+        "borrowed_books": [
+            "12030"
+        ]
+    },
+    {
+        "name": "Mr Aliando",
+        "member_id": "M002",
+        "borrowed_books": []
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Koding Next E-Book",
+        "author": "Dio",
+        "isbn": "1234567890",
+        "is_borrowed": false
+    },
+    {
+        "title": "Vocabulary",
+        "author": "Mr Dio",
+        "isbn": "12030",
+        "is_borrowed": true
+    }
+]

@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #090904;
+  margin: 0;
+  padding: 20px;
+}
+
+.board {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.column {
+  background: #e0e0e0;
+  box-shadow: 9px 9px 9px 5px #676363;
+  padding: 15px;
+  border-radius: 7px;
+  width: 300px;
+  min-height: 400px;
+}
+.column:nth-child(2) {
+  background: #739ac0;
+  box-shadow: 9px 9px 9px 5px #323436;
+}
+.column:nth-child(3) {
+  background: #73c091;
+  box-shadow: 9px 9px 9px 5px #282f2b;
+}
+.column h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.tasks {
+  min-height: 200px;
+  padding-bottom: 10px;
+}
+
+.task {
+  background: #fff;
+  padding: 10px;
+  border-radius: 3px;
+  margin-bottom: 10px;
+  cursor: grab;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.12),
+    0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.task:active {
+  cursor: grabbing;
+}
+
+.add-task-form {
+  display: flex;
+  margin-top: 10px;
+}
+
+.add-task-form input {
+  flex-grow: 1;
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 3px 0 0 3px;
+}
+
+.add-task-form button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 0 3px 3px 0;
+  cursor: pointer;
+}
+
+.add-task-form button:hover {
+  background: #0056b3;
+}
+@media (max-width: 900px) {
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}

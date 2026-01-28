@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="board">
+      <div class="column" id="todo" ondragover="allowDrop(event)" ondrop="drop(event)">
+        <h2>To Do</h2>
+        <div class="tasks"></div>
+        <div class="add-task-form">
+          <input type="text" placeholder="New task..." />
+          <button>Add Task</button>
+        </div>
+      </div>
+      <div class="column" id="inprogress" ondragover="allowDrop(event)" ondrop="drop(event)">
+        <h2>In Progress</h2>
+        <div class="tasks"></div>
+        <div class="add-task-form">
+          <input type="text" placeholder="New task..." />
+          <button>Add Task</button>
+        </div>
+      </div>
+      <div class="column" id="done" ondragover="allowDrop(event)" ondrop="drop(event)">
+        <h2>Done</h2>
+        <div class="tasks"></div>
+        <div class="add-task-form">
+          <input type="text" placeholder="New task..." />
+          <button>Add Task</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
